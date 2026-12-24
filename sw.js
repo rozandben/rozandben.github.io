@@ -5,8 +5,8 @@
 // - /v1/ و مبدأهای دیگر هرگز لمس نمی‌شوند.
 
 // این دو مقدار را vite.config.ts هنگام ساخت از روی خود فایل‌ها پر می‌کند؛ دستی عوضشان نکنید.
-const VERSION = "a18b6beb3134";
-const PRECACHE = ["/","/assets/index-BRonSviq.js","/assets/index-BpQ0z7V-.css","/fonts/vazirmatn-bold.woff2","/fonts/vazirmatn-regular.woff2","/icon-180.png","/icon-192.png","/icon-512.png","/icon.svg","/manifest.webmanifest"];
+const VERSION = "38df37319613";
+const PRECACHE = ["/","/assets/index-BLmB6Do_.css","/assets/index-CPSJnsZl.js","/fonts/vazirmatn-bold.woff2","/fonts/vazirmatn-regular.woff2","/icon-180.png","/icon-192.png","/icon-512.png","/icon.svg","/manifest.webmanifest"];
 
 const SHELL_CACHE = "app-shell-v" + VERSION;
 // بدون شمارهٔ نسخه: دانلودهای کاربر با به‌روزرسانی اپ پاک نمی‌شوند. همین نام در src/offline.ts هم هست.
